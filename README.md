@@ -80,22 +80,15 @@ Comporte-se como um especialista em Engenharia de Prompts e Arquitetura de Agent
 
 > **[PREENCHER: Suba os arquivos baixados do Estúdio para o repositório e ajuste os nomes/links abaixo conforme o que você gerou.]**
 
-* **Mapa Mental (PNG):** `[PREENCHER: Link ou nome do arquivo, ex: materiais/mapa-mental.png]`
-* **Slides / Guia de Estudos (PDF):** `[PREENCHER: Link ou nome do arquivo, ex: materiais/guia-de-estudos.pdf]`
-* **Resumo em Áudio (opcional):** `[PREENCHER: Link ou nome do arquivo, se tiver baixado]`
+* **Mapa Mental (PNG):** `material/NotebookLM_Mind_Map.png`
+* **Slides / Guia de Estudos (PDF):** `material/Engenharia_de_Prompts_e_Agentes_de_IA.pdf`
+* **Resumo em Áudio:** `material/Como_implementar_Agentes_de_IA_seguros.m4a`
 
 ---
 
 ## 🔗 Link do Notebook Compartilhado
 
-* **Acesse o notebook no Gemini Notebook:** `[PREENCHER: Cole aqui o link público de compartilhamento do seu notebook]`
+* **Acesse o notebook no Gemini Notebook:** `https://notebook.google.com/notebook/2f9577ac-05f2-4e79-835b-057ff309b32f`
 
 ---
 
-## ✅ Checklist antes de enviar na DIO
-
-- [ ] Cada resposta citada no README mostra de qual fonte veio
-- [ ] O link do notebook abre normalmente e não contém dados pessoais
-- [ ] Todos os arquivos citados (prints, PNG, PDF) existem no repositório
-- [ ] Repositório está **público**, em **minúsculas** e **sem acento** (ex: `segundo-cerebro-agentes-ia`)
-- [ ] O link enviado na plataforma da DIO é o do **repositório no GitHub**
