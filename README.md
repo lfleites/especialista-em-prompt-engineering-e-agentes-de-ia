@@ -70,8 +70,9 @@ Comporte-se como um especialista em Engenharia de Prompts e Arquitetura de Agent
 ### 📸 Evidências (Prints do Chat com Citações)
 
 
-* ![Print 1 - Resposta com citações](prints/print-1.png)
-* ![Print 2 - Resposta com citações](prints/print-2.png)
+* ![Print 1 - Resposta com citações](prints/pergunta1.png)
+* ![Print 2 - Resposta com citações](prints/pergunta2.png)
+* ![Print 2 - Resposta com citações](prints/pergunta3.png)
 
 ---
 
