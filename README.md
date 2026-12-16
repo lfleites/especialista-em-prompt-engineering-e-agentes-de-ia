@@ -72,13 +72,11 @@ Comporte-se como um especialista em Engenharia de Prompts e Arquitetura de Agent
 
 * ![Print 1 - Resposta com citações](prints/pergunta1.png)
 * ![Print 2 - Resposta com citações](prints/pergunta2.png)
-* ![Print 2 - Resposta com citações](prints/pergunta3.png)
+* ![Print 3 - Resposta com citações](prints/pergunta3.png)
 
 ---
 
 ## 🛠️ Materiais Gerados no Estúdio
-
-> **[PREENCHER: Suba os arquivos baixados do Estúdio para o repositório e ajuste os nomes/links abaixo conforme o que você gerou.]**
 
 * **Mapa Mental (PNG):**
   ![Mapa Mental - Engenharia de Prompts e Agentes de IA](material/NotebookLM_Mind_Map.png)
@@ -89,7 +87,7 @@ Comporte-se como um especialista em Engenharia de Prompts e Arquitetura de Agent
 
 ## 🔗 Link do Notebook Compartilhado
 
-* **Acesse o notebook no Gemini Notebook:** `https://notebook.google.com/notebook/2f9577ac-05f2-4e79-835b-057ff309b32f`
+* **Acesse o notebook no Gemini Notebook:** [Abrir no Gemini Notebook](https://notebook.google.com/notebook/2f9577ac-05f2-4e79-835b-057ff309b32f)
 
 ---
 
