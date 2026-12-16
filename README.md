@@ -40,7 +40,7 @@ Comporte-se como um especialista em Engenharia de Prompts e Arquitetura de Agent
 
 
 
-### 1. Qual a diferença entre um LLM comum e um Agente de IA, segundo as fontes?
+### 1. `Qual a diferença entre um LLM comum e um Agente de IA, segundo as fontes?`
 * **Resumo da resposta:** ` A principal diferença está na autonomia e na execução de ações: enquanto um LLM comum apenas processa o prompt e gera texto com base no seu treinamento, um Agente de IA usa o LLM como "cérebro" para planejar, tomar decisões e executar tarefas completas de forma autônoma. Ele opera em ciclos de raciocínio, ação e observação (como no padrão ReAct), apoiado em três pilares: uso de ferramentas externas (APIs, bancos de dados, buscas), planejamento/raciocínio (quebrar objetivos em subtarefas e adaptar o plano) e memória (curto e longo prazo). Na prática, um LLM comum apenas sugere restaurantes em texto; um Agente de IA consulta sua agenda, verifica disponibilidade, faz a reserva via API e cria o evento no calendário. `
 
 
@@ -50,17 +50,25 @@ Comporte-se como um especialista em Engenharia de Prompts e Arquitetura de Agent
 3\. **"O que é um agente ReAct?" (IBM)**
 4\. **"Guia de engenharia de comando para IA" (Google Cloud)** e **"Prompt engineering" (OpenAI API)**
 
-### 2. `[PREENCHER: Pergunta 2 — ex: Como funciona o padrão ReAct na prática?]`
-* **Resumo da resposta:** `[PREENCHER: Cole ou resuma aqui a resposta gerada pelo notebook]`
-* **Fontes citadas:** `[PREENCHER: Ex: IBM Think (ReAct Agent), Código Fonte TV]`
+### 2. `Como funciona o padrão ReAct (Reasoning + Acting) na prática?`
+* **Resumo da resposta:** `O padrão ReAct (Reasoning + Acting) combina raciocínio em cadeia de pensamento (Chain of Thought) com a execução de ações via ferramentas externas, operando em um ciclo iterativo até concluir a tarefa: 1. Pensamento (Thought), onde o agente analisa o pedido e divide em etapas; 2. Ação (Action), onde ele escolhe e chama uma ferramenta externa (como busca na web, API ou calculadora); e 3. Observação (Observation), onde recebe o retorno real da ferramenta e atualiza o contexto. Esse ciclo (Pensamento → Ação → Observação) se repete até o agente reunir os dados necessários para entregar a Resposta Final.`
+* **Fontes citadas:** 
+1\. **"O que é um agente ReAct?" (IBM)**
+2\. **"Agentes de IA (O que são e como trabalhar com eles) // Dicionário do Programador" (Vídeo YouTube)**
+3\. **"Building effective AI agents" (Anthropic)**
+4\. **"Guia de engenharia de comando para IA" (Google Cloud)**
 
-### 3. `[PREENCHER: Pergunta 3 — ex: Quais são as boas práticas de Engenharia de Prompts?]`
-* **Resumo da resposta:** `[PREENCHER: Cole ou resuma aqui a resposta gerada pelo notebook]`
-* **Fontes citadas:** `[PREENCHER: Ex: Google Cloud, OpenAI Developers]`
+### 3. `Quais são as boas práticas de Engenharia de Prompts?`
+* **Resumo da resposta:** `As principais boas práticas de Engenharia de Prompts combinam clareza estrutural, contexto e condução do raciocínio: 1. Especificidade e clareza (verbos de ação, tamanho, formato e público-alvo definidos); 2. Atribuição de papel e estruturação (definir persona/regras no system prompt e usar Markdown/tags XML para separar instruções, contexto e exemplos); 3. Few-Shot Learning (fornecer de 2 a 3 exemplos de entrada e saída para guiar o padrão da resposta); 4. Chain of Thought (estimular o raciocínio passo a passo antes da resposta final); 5. Fornecimento de contexto (anexar dados e referências para reduzir alucinações); e 6. Iteração e versionamento (testar variações continuamente e manter prompts versionados e avaliados em código).`
+* **Fontes citadas:** 
+1\. **"Guia de engenharia de comando para IA" (Google Cloud)**
+2\. **"Prompt engineering | OpenAI API"**
+3\. **"Agentes de IA (O que são e como trabalhar com eles) // Dicionário do Programador" (Vídeo YouTube)**
+4\. **"O que é um agente ReAct?" (IBM)**
+5\. **"Building effective AI agents" (Anthropic)**
 
 ### 📸 Evidências (Prints do Chat com Citações)
 
-> **[PREENCHER: Salve os prints em uma pasta `prints/` ou `assets/` no repositório e atualize os caminhos abaixo.]**
 
 * ![Print 1 - Resposta com citações](prints/print-1.png)
 * ![Print 2 - Resposta com citações](prints/print-2.png)
