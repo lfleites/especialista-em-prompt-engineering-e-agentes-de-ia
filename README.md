@@ -80,9 +80,10 @@ Comporte-se como um especialista em Engenharia de Prompts e Arquitetura de Agent
 
 > **[PREENCHER: Suba os arquivos baixados do Estúdio para o repositório e ajuste os nomes/links abaixo conforme o que você gerou.]**
 
-* **Mapa Mental (PNG):** `material/NotebookLM_Mind_Map.png`
-* **Slides / Guia de Estudos (PDF):** `material/Engenharia_de_Prompts_e_Agentes_de_IA.pdf`
-* **Resumo em Áudio:** `material/Como_implementar_Agentes_de_IA_seguros.m4a`
+* **Mapa Mental (PNG):**
+  ![Mapa Mental - Engenharia de Prompts e Agentes de IA](material/NotebookLM_Mind_Map.png)
+* **Slides / Guia de Estudos (PDF):** [Abrir apresentação em PDF](material/Engenharia_de_Prompts_e_Agentes_de_IA.pdf)
+* **Resumo em Áudio:** [Ouvir resumo em áudio (.m4a)](material/Como_implementar_Agentes_de_IA_seguros.m4a)
 
 ---
 
